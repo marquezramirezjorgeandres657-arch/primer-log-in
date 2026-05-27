@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  /* Imagen de fondo principal (puedes cambiar 'prefeco.png' por otra si lo deseas) */
+  background: url('prefeco.jpg') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+  /* Centrado perfecto de la caja utilizando Flexbox */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Capa oscura sobre el fondo general para mejorar el contraste */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.login-box {
+  position: relative;
+  z-index: 1;
+  background: url('https://images.unsplash.com/photo-1601597111158-3e37d4c1887c?auto=format&fit=crop&w=400&q=80') no-repeat center;
+  background-size: cover;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 350px;
+  color: white;
+}
+
+/* Capa semitransparente dentro del cuadro de login para que el texto sea legible */
+.login-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+  z-index: -1;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.login-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #fff;
+  font-size: 14px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+.login-box input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #00c853;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-box input[type="submit"]:hover {
+  background-color: #00b248;
+}
+
+.login-box .extra {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-box .extra a {
+  text-decoration: none;
+  color: #00e5ff;
+  font-size: 13px;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.login-box .extra a:hover {
+  text-decoration: underline;
+}
